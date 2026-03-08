@@ -1,0 +1,37 @@
+body{
+ font-family:Arial;
+ padding:20px;
+}
+
+table{
+ border-collapse:collapse;
+}
+
+td, th{
+ border:1px solid #ccc;
+ padding:6px;
+ text-align:center;
+}
+
+.cell{
+ cursor:pointer;
+ width:60px;
+}
+
+.doctor{
+ background:#e46f2b;
+ color:white;
+}
+
+.nmt{
+ background:#86a9c9;
+}
+
+.scan{
+ background:#2f6b2f;
+ color:white;
+}
+
+.patient{
+ background:#ddd;
+}

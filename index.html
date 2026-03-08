@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Patient Scheduler</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Patient Scheduler</h2>
+
+<table id="patientTemplate">
+<tr>
+<th>Doctor</th>
+<th>NMT</th>
+<th>GAP</th>
+<th>GAP</th>
+<th>Scan</th>
+<th>Scan</th>
+<th>Doctor</th>
+</tr>
+
+<tr>
+<td><input value="45"></td>
+<td><input value="30"></td>
+<td><input value="30"></td>
+<td><input value="30"></td>
+<td><input value="30"></td>
+<td><input value="30"></td>
+<td><input value="30"></td>
+</tr>
+</table>
+
+<br>
+
+<button onclick="bookPatient()">Book Patient</button>
+<button onclick="clearSchedule()">Clear Schedule</button>
+
+<h2>Day Schedule</h2>
+
+<table id="scheduleGrid">
+</table>
+
+<script src="app.js"></script>
+
+</body>
+</html>
